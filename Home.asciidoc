@@ -1,0 +1,12 @@
+=Title
+
+This is a paragraph
+
+[source,ruby]
+----
+  def hello name
+    puts "Hello #{name}!"
+  end
+  hello "Bob"
+----
+
