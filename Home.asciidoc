@@ -1,6 +1,9 @@
 = Level 1 heading
+----
+The hard way
+----
 
-normal bold italic
+normal *bold* _italic_
 
 == Level 2 heading
 
