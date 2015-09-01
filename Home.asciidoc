@@ -16,12 +16,14 @@ This is a paragraph
   hello "Bob"
 ----
 
-A list...
+A list
+
 * one
 * two
 * three
 
-A numbered list...
+A numbered list
+
 1. one
 1. two
 1. three
