@@ -1,4 +1,10 @@
-=Title
+== Level 1 heading
+
+== Level 2 heading
+
+== Level 3 heading
+
+== Level 4 heading
 
 This is a paragraph
 
