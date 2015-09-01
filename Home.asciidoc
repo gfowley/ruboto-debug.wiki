@@ -1,7 +1,8 @@
 = Level 1 heading
-----
+
+____
 The hard way
-----
+____
 
 normal *bold* _italic_
 
