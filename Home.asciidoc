@@ -22,7 +22,7 @@ A list...
 * three
 
 A numbered list...
-. one
+1. one
 . two
 . three
 
