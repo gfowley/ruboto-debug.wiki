@@ -10,10 +10,10 @@ This is a paragraph
 
 [source,ruby]
 ----
-  def hello name
-    puts "Hello #{name}!"
-  end
-  hello "Bob"
+def hello name
+  puts "Hello #{name}!"
+end
+hello "Bob"
 ----
 
 A list
@@ -24,8 +24,8 @@ A list
 
 A numbered list
 
-1. one
-1. two
-1. three
+. one
+. two
+. three
 
 
